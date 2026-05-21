@@ -1,0 +1,8 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+xgboost>=1.7
+optuna>=3.0
+matplotlib>=3.6
+openpyxl>=3.0
+streamlit>=1.30
